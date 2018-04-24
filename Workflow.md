@@ -14,3 +14,5 @@ Code should be reviewed by at least one person, not involved writing it.
 
 ## Testing
 
+use TDD
+new code needs test coverage
