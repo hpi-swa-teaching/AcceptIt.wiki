@@ -8,6 +8,10 @@ This commit will... "Add the login screen. Ref #24"
 * point at the end
 * add Referece
 
+## Branch naming
+
+initials-IssueNumber-short description
+
 ## Review
 
 Code should be reviewed by at least one person, not involved writing it.
