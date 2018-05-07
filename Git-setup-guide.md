@@ -1,6 +1,8 @@
 The following will explain how to set up this git repo in your squeak image
 
-## 1. create empty folder in Contents\Resources (e.g Contents\Resources\acceptit)
+## 1. create an empty folder for your git repo
+
+navigate to your squeak image and create a folder in your Contents\Resources (e.g Contents\Resources\acceptit)
 
 ## 2. Open git browser
 
