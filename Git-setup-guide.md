@@ -16,11 +16,13 @@ Right Click the project area and choose clone project. Now enter the clone URL f
 
 To import changes visit the branch ``origin\develop``.
 Run 
-``Metacello new
+```smalltalk
+Metacello new
   baseline: 'AcceptIt';
   repository: 'github://hpi-swa-teaching/AcceptIt/packages';
   get;
-  load``
+  load
+```
 in a workspace.
 Now right clock on the latest commit and select ``checkout objects``.
 
