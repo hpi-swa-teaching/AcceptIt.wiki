@@ -8,6 +8,18 @@ Open the git browser under Apps/Git Browser in the menu bar
 
 ## 3. Clone Project
 
-Right Click the project area and choose clone project. Now enter the clone URL from the github repo.
+Right Click the project area and choose clone project. Now enter the clone URL from the github repo ``https://github.com/hpi-swa-teaching/AcceptIt.git`` and name it ``AcceptIt``
+
+## 4. Checkout Changes
+
+To import changes visit the branch ``origin\develop``.
+Run 
+``Metacello new
+  baseline: 'AcceptIt';
+  repository: 'github://hpi-swa-teaching/AcceptIt/packages';
+  get;
+  load``
+in a workspace.
+Now right clock on the latest commit and select ``checkout objects``.
 
 
