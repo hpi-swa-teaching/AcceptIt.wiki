@@ -24,6 +24,6 @@ Metacello new
   load
 ```
 in a workspace.
-Now right clock on the latest commit and select ``checkout objects``.
+Now right click on the latest commit and select ``checkout objects``.
 
 
