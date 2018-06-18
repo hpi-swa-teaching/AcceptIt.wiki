@@ -28,3 +28,11 @@ Metacello new
 in a workspace.
 Now right click on the latest commit and select ``checkout objects``.
 
+If you are prompted with missing MTFTestCase Classes then install it seperatly:
+
+```
+Metacello new
+    baseline: 'Project12';
+    repository: 'github://hpi-swa-teaching/Morphic-Testing-Framework:master/packages';
+    load.
+```
