@@ -32,3 +32,5 @@ Then I should be able to taste a cookie on my tongue
 1. Everytime the grammar or semantic is changed it is important not to forget to recompile the corresponding grammar class. So for example if I want to remove the braces around step definitions and write `given` isntead of `(given)` I have to call `ACLibraryGrammar recompile` in the workspace afterwards for the changes to take effect.
 
 2. To commit our custom compiled methods, a method inside of MetaCello was overridden. Sadly MetaCello doesn't respect `parserClass` and always uses the default Parser which can **only** parse smalltalk code. Fixing this is very difficult though. So as a work around we've come to the conclusion that all Library just have to have the prefix *ACLibrary* and all userstories have to have the prefix *ACUserStory* which will then be checked inside of the problematic method.
+
+3. Testing with coverage is disabled. Sadly because of some metaprogrammin happening in the ACUserStory class, testing with coverage in SmalltalkCI leads to a crash. If you try test coverage inside the image it should work out fine though.
