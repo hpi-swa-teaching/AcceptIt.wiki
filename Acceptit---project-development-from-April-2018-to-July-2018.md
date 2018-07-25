@@ -30,10 +30,10 @@ Next, we will lock at some of these items and describe why they posed challenges
 #### Explaining the problem
 When you commit in squeak all the squeak objects need to be transformed to textfiles. 
 This is done in Squot/MetaChello. By iterating through all packages and classes it takes converts classes and methods into files. Methods are saved in a file with the filename being the selector of the method.
-To retrieve the selector of a method the Object parser is used.  This is done in ```addMethodDefinitionsForClass:methodProperties:in:extensionMethod:``` And here lies the problem: scenarios and steps are not parsable by the object parser. Unfortunately, the ```parserClass``` of the class containing the method is not respected. So they try to parse steps with the Object parser and fail and so does the commit. We solved this by overriding the method and use our custom Parsers for User stories and Libraries which have to use the suffix ACStory and ACLibrary respectively. More details [here](https://github.com/hpi-swa-teaching/AcceptIt/wiki/Things-to-note-when-working-on-acceptit#problems-resulting-from-this-implementation`)
- 
+To retrieve the selector of a method the Object parser is used.  This is done in ```addMethodDefinitionsForClass:methodProperties:in:extensionMethod:``` And here lies the problem: scenarios and steps are not parsable by the object parser. Unfortunately, the ```parserClass``` of the class containing the method is not respected. So they try to parse steps with the Object parser and fail and so does the commit.  
 
 #### Our solution
+We solved this by overriding the method and use our custom Parsers for User stories and Libraries which have to use the suffix ACStory and ACLibrary respectively. More details [here](https://github.com/hpi-swa-teaching/AcceptIt/wiki/Things-to-note-when-working-on-acceptit#problems-resulting-from-this-implementation`)
 
 # Whats next
 
