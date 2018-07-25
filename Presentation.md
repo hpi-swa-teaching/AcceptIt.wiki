@@ -1,3 +1,0 @@
-As part of the curriculum, we presented the state of this project and our development techniques.
-The slides can be found [here](https://docs.google.com/presentation/d/15fMTj4AvL7zbTS7D00_QQRFghKjjuZY295cn4TCL8RQ/edit?usp=sharing)
-The talk is mainly focussed on the general goal of the project and our development techniques, so feel free to contact us for further insights into implementation details.
