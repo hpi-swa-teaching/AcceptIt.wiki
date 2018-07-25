@@ -39,4 +39,8 @@ To retrieve the selector of a method the Object parser is used.  This is done in
 
 Here are a few ideas about what could be done next:
 
-* expand user story browser 
+* expand user story browser
+* work on a proper fix for the git problem
+* expand functionality with ```Scenario Outline``` and ```Background``` ([more details](https://docs.cucumber.io/gherkin/reference/))
+* add ```But``` step
+* refactoring: some methods are tagged with ```self flag: #refactor```
