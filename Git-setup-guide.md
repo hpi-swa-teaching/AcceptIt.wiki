@@ -14,7 +14,7 @@ Right Click the project area and choose clone project. Now enter the clone URL f
 
 ## 4. Checkout Changes
 
-**The master should not be checked out! ** the master is not adapted for squeak git and might break your repo if checked out
+**The master should not be checked out!** the master is not adapted for squeak git and might break your repo if checked out
 
 To import changes visit the branch ``origin\develop``.
 Run 
