@@ -39,3 +39,5 @@ anotherMethodName: aValue
  self dontForgetThePointAtTheEnd.
 
 ```
+## General
+Use common coding practice when writing new code: Write small methods, refactor relentlessly, improve the system, write regressiontests when fixing bugs
