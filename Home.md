@@ -7,6 +7,7 @@ Welcome to the AcceptIt wiki! Check out some of our interesting articles:
 
 ### Organisational
 
+Summary on [development progress](https://github.com/hpi-swa-teaching/AcceptIt/wiki/Acceptit---project-development-from-April-2018-to-July-2018)  
 For details on our development guidelines check out our 
 [Project Standards](https://github.com/hpi-swa-teaching/AcceptIt/wiki/Project-Standards)  
 
