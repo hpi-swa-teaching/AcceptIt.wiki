@@ -35,6 +35,10 @@ To retrieve the selector of a method the Object parser is used.  This is done in
 #### Our solution
 We solved this by overriding the method and use our custom Parsers for User stories and Libraries which have to use the suffix ACStory and ACLibrary respectively. More details [here](https://github.com/hpi-swa-teaching/AcceptIt/wiki/Things-to-note-when-working-on-acceptit#problems-resulting-from-this-implementation`)
 
+### Understanding the Project
+
+Due to a lack of documentation, we struggled to find out what already works or should work and what was out the scope of the project. So you could never tell for certain whether something was a missing feature or a bug. Furthermore, the functionality of acceptit was unclear as there were no tests displaying its usage. We had to reverse engineer it all. This experience showed us the importance of documentation and we are determined to prevent the next group from having the same fate. 
+
 # Whats next
 
 Here are a few ideas about what could be done next:
