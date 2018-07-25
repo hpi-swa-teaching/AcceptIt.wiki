@@ -1,4 +1,4 @@
-We (that is ) worked on accepit during the summer term of 2018 as part of the Software engineering course at the HPI. 
+We (that is [Jascha Beste](https://github.com/Askir), [Erik Ziegler](https://github.com/erksch), [Elias Maas](https://github.com/Xhenet)[Marcel Schmidberger](https://github.com/MarcelSchmidberger)) worked on accepit during the summer term of 2018 as part of the Software engineering course at the HPI. 
 In this article, we will document the state of the project we started with, outline our progress in development and name a few features that could be worked upon for further development.
 
 # The starting point
